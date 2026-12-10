@@ -9,7 +9,7 @@
     }
 
     public function hash(){
-      // imsert your hash formula here
+      // insert your hash formula here
     }
     
   }
